@@ -1,6 +1,8 @@
 # The Worst Pizza Topping
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed.svg)](https://make.fun/bounty/u-motasimfuad-the-worst-pizza-topping-062c6893)
+[![make.fun · u-motasimfuad-the-worst-pizza-topping-062c6893](https://make.fun/badge/u-motasimfuad-the-worst-pizza-topping-062c6893.svg)](https://make.fun/bounty/u-motasimfuad-the-worst-pizza-topping-062c6893?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-worst-pizza-topping-062c6893)
+[![rank](https://make.fun/badge/u-motasimfuad-the-worst-pizza-topping-062c6893/giandisruw/u-motasimfuad-the-worst-pizza-topping-062c6893/rank.svg)](https://make.fun/bounty/u-motasimfuad-the-worst-pizza-topping-062c6893/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-worst-pizza-topping-062c6893)
+[![reward](https://make.fun/badge/u-motasimfuad-the-worst-pizza-topping-062c6893/giandisruw/u-motasimfuad-the-worst-pizza-topping-062c6893/reward.svg)](https://make.fun/bounty/u-motasimfuad-the-worst-pizza-topping-062c6893?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-worst-pizza-topping-062c6893)
 [![python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
